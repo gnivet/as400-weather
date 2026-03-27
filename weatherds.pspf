@@ -1,0 +1,51 @@
+     A*%%TS  SD  20260323  124049  GNIVET      REL-V7R5M0  5770-WDS
+     A*%%EC
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A          R WEATHER01
+     A*%%TS  SD  20260323  124049  GNIVET      REL-V7R5M0  5770-WDS
+     A                                      CF03(03)
+     A                                  1  2'WEATHER '
+     A                                      COLOR(BLU)
+     A                                  1 73DATE
+     A                                      EDTCDE(Y)
+     A                                      COLOR(BLU)
+     A                                  2  2USER
+     A                                      COLOR(BLU)
+     A                                  2 73TIME
+     A                                      COLOR(BLU)
+     A                                  5  2'Enter City. . . . . . . . . .'
+     A                                  7  2'Weather condition . . . . . .'
+     A            ERRMSG        78A  O 24  2
+     A  50                                  DSPATR(RI)
+     A                                  2 31'Get Weather for a City'
+     A                                      COLOR(WHT)
+     A            WCITY         25A  B  5 33COLOR(WHT)
+     A                                      DSPATR(PC)
+     A                                      CHECK(LC)
+     A            WTEXT         45A  O  7 33COLOR(YLW)
+     A                                  9  2'Current Temperature . . . . .'
+     A                                  9 41'Degree Celsius'
+     A                                      COLOR(TRQ)
+     A                                 23  2'F3=Exit'
+     A                                      COLOR(BLU)
+     A            CURTEMP        5Y 2O  9 33EDTWRD('   .  ')
+     A                                      COLOR(WHT)
+     A            WPLACE       100A  O 15 33COLOR(WHT)
+     A                                 10  2'Current wind. . . . . . . . .'
+     A            CURWIND        5Y 2O 10 33EDTWRD('   .  ')
+     A                                      COLOR(WHT)
+     A                                 10 41'Km / Hours'
+     A                                      COLOR(TRQ)
+     A                                  6  3'                                  -
+     A                                                                         -
+     A                                              '
+     A                                 11  2'Longitude . . . . . . . . . .'
+     A            CURLONG        6Y 3O 11 33COLOR(WHT)
+     A                                      EDTWRD('   .   ')
+     A                                 12  2'Latitude . . . . . . . . . . '
+     A            CURLAT         6Y 3O 12 33COLOR(WHT)
+     A                                      EDTWRD('   .   ')
+     A                                 15  2'City area details. . . . . .'
+     A                                 13  2'Humidity . . . . . . . . . .'
+     A            CURHUM         2Y 0O 13 33
